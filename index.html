@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Safe Deal — مكانك الآمن للبيع والشراء</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- شريط التنقل -->
+  <nav class="navbar" aria-label="شريط التنقل">
+    <div class="nav-wrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>Safe Deal</span>
+      </div>
+      <div class="nav-links">
+        <a href="#hero" class="active">الرئيسية</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#locations">مواقعنا</a>
+        <a href="#partners">شركاؤنا</a>
+        <a href="#booking">احجز موعدك</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+      <button class="mode-toggle" id="modeToggle" aria-label="تبديل الوضع النهاري والليلي">
+        <span id="modeIcon">☀️</span> <span id="modeLabel">نهاري</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- الرئيسية -->
+  <section id="hero">
+  <div class="hero">
+    <div>
+      <span class="badge">توثيق • أمان • شفافية</span>
+      <h1>Safe Deal — مكانك الآمن للبيع والشراء</h1>
+      <p class="section-desc">نوفر مكان محايد وموثّق للصفقات...</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn">احجز موعدك الآن</a>
+        <a href="#services" class="btn secondary">تعرّف على خدماتنا</a>
+      </div>
+    </div>
+
+    <!-- مكان الفيديو أو الصورة الكبيرة -->
+    <div class="hero-media">
+      <!-- فيديو تعريفي -->
+      <video controls poster="images/hero-poster.jpg" width="100%">
+        <source src="videos/intro.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+
+      <!-- أو صورة كبيرة -->
+      <!-- <img src="images/hero-image.jpg" alt="صورة تعريفية عن Safe Deal"> -->
+    </div>
+  </div>
+</section>
+
+
+    <!-- خدماتنا -->
+<section id="services">
+  <div class="section-header">
+    <h2 class="section-title">خدماتنا <span class="slash">/</span> ما الذي نقدمه؟</h2>
+    <p class="section-desc">ثلاث ركائز أساسية تضمن نزاهة كل صفقة.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <img src="images/contract.png" alt="عقد قانوني" class="service-img">
+      <h4>عقد قانوني موثّق</h4>
+      <p>كتابة عقد بسيط وواضح يحدّد المسؤوليات ويُثبت الاتفاق.</p>
+    </div>
+    <div class="card">
+      <img src="images/video.png" alt="تصوير فيديو" class="service-img">
+      <h4>تصوير فيديو للمعاملة</h4>
+      <p>تسجيل مرئي قصير يحفظ تفاصيل التسليم والاستلام.</p>
+    </div>
+    <div class="card">
+      <img src="images/money-check.png" alt="مراجعة الفلوس" class="service-img">
+      <h4>مراجعة الفلوس بجهاز كشف</h4>
+      <p>فحص سريع للتأكد من سلامة العملة قبل إتمام الصفقة.</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- مواقعنا -->
+    <section id="locations">
+      <div class="section-header">
+        <h2 class="section-title">مواقعنا <span class="accent">/</span> اختر الأقرب إليك</h2>
+        <p class="section-desc">نوسّع شبكة نقاط الخدمة تدريجياً لتغطية مناطق أكثر.</p>
+      </div>
+      <div class="locations">
+        <div class="loc">
+          <div class="card loc-card">
+            <h4>6 أكتوبر — دريم لاند مول</h4>
+            <p>الدور الثاني • موقف سيارات متاح • أمن وحراسة</p>
+          </div>
+        </div>
+        <div class="loc">
+          <div class="card loc-card">
+            <h4>المهندسين — شارع جامعة الدول</h4>
+            <p>نقطة لقاء محايدة • سهولة وصول</p>
+          </div>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn secondary" href="#booking">احجز في أقرب نقطة خدمة</a>
+      </div>
+    </section>
+
+    <!-- شركاؤنا -->
+    <section id="partners">
+      <div class="section-header">
+        <h2 class="section-title">شركاؤنا <span class="warn">/</span> ثقة تمتد</h2>
+        <p class="section-desc">نعمل مع شركاء موثوقين لدعم التجربة وضمان الجودة.</p>
+      </div>
+      <div class="partners-row">
+        <div class="partner">LOGO</div>
+        <div class="partner">LOGO</div>
+        <div class="partner">LOGO</div>
+        <div class="partner">LOGO</div>
+        <div class="partner">LOGO</div>
+      </div>
+    </section>
+
+    <!-- احجز موعدك -->
+    <section id="booking">
+      <div class="section-header">
+        <h2 class="section-title">احجز موعدك الآن</h2>
+        <p class="section-desc">املأ البيانات التالية لتأكيد حجزك.</p>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <div class="input">
+          <label for="name">الاسم الكامل</label>
+          <input id="name" name="name" type="text" placeholder="اكتب اسمك هنا" required />
+        </div>
+        <div class="input">
+          <label for="phone">رقم الموبايل</label>
+          <input id="phone" name="phone" type="tel" placeholder="01XXXXXXXXX" required />
+        </div>
+        <div class="input">
+          <label for="type">نوع العملية</label>
+          <select id="type" name="type" required>
+            <option value="">اختر...</option>
+            <option value="buy">شراء</option>
+            <option value="sell">بيع</option>
+          </select>
+        </div>
+        <div class="input">
+          <label for="category">نوع المنتج</label>
+          <select id="category" name="category" required>
+            <option value="">اختر...</option>
+            <option>موبايل</option>
+            <option>لابتوب</option>
+            <option>أثاث</option>
+            <option>أخرى</option>
+          </select>
+        </div>
+        <div class="input">
+          <label for="date">التاريخ</label>
+          <input id="date" name="date" type="date" required />
+        </div>
+        <div class="input">
+          <label for="time">الوقت</label>
+          <input id="time" name="time" type="time" required />
+        </div>
+        <div class="input full">
+          <label for="notes">ملاحظات</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="اكتب أي تفاصيل إضافية..."></textarea>
+        </div>
+        <div class="full">
+          <button class="btn" type="submit">تأكيد الحجز</button>
+        </div>
+      </form>
+      <p id="bookingMsg" class="section-desc booking-msg"></p>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section id="contact">
+      <div class="section-header">
+        <h2 class="section-title">تواصل معنا</h2>
+        <p class="section-desc">نحن هنا للإجابة على أسئلتك ومساعدتك.</p>
+      </div>
+      <div class="contact">
+        <div class="item">
+          <strong>واتساب:</strong>
+          <p class="section-desc">+20 1X XXX XXXX</p>
+        </div>
+        <div class="item">
+          <strong>البريد الإلكتروني:</strong>
+          <p class="section-desc">info@safedeal.eg</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer>
+    <div class="footer-wrap">
+      <div>© 2025 Safe Deal — جميع الحقوق محفوظة.</div>
+      <div class="footer-links">
+        <a href="#">الأسئلة الشائعة</a>
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">الشروط والأحكام</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
